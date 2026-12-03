@@ -115,6 +115,8 @@
   "VehicleData":
   {
     "boatDecayMultiplier": 0.25,
+    "motorbikeDecayMultiplier": 0.25,
+    "carDecayMultiplier": 0,
     "canDetachAttachedCarWheels": true,
     "canDamageAttachedCarWheels": true,
     "canDetachAttachedBikeWheels": true,
